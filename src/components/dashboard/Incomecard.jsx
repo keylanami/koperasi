@@ -9,14 +9,21 @@ export default function Incomecard({title, amount, percentage, change, type}) {
         : "texxt-gray-500 bg-gray-100";
 
     return (
-        <Card>
+        <Card className={`font-sans`}>
             <CardHeader>
-                <CardTitle className="text-lg text-blue-900">
+                <CardTitle className="text-l underline text-gray-900 font-extralight pb-5"> <span>Pendapatan </span>
                 {title}
                 </CardTitle>
 
+
                 <CardContent>
-                    <h2 className="text-lg font-light">Rp <span className="text-3xl font-bold">{amount.toLocaleString("id-ID")}<span className="text-sm text-gray-400 font-light">.000</span> </span></h2>
+                    <h2 className="text-right text-sm font-light mb-5">
+                        Rp. <span className= "text-3xl font-bold">{amount.toLocaleString("id-ID")}
+                            
+                            <span className="text-gray-400 font-light">
+                                .000</span></span>
+                    </h2>
+                    
 
                     <div className="flex items-center justify-end gap-2 text-sm mt-2">
                         <span className={`px-2 py-1 rounded-full ${color}`}>{percentage}%

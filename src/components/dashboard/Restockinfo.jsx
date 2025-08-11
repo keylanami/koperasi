@@ -8,13 +8,14 @@ export default function Restockinfo({status, name, code, stock}){
     : "bg-yellow-100 text-yellow-600";
 
     return (
-        
-        <div className="flex justify-between items-center p-3 bg-white rounded-lg border shadow-sm">
+        <div className="flex justify-between items-center p-3 w-4l font-sans bg-white rounded-lg border shadow-sm">
 
             <div className="flex items-center gap-3">
-                <Badge className={`${badgeColor} font-semibold`}>
+                <Badge className={`${badgeColor} font-semibold px-3`}>
                     {status}
                 </Badge>
+                
+
 
                 <span className="font-medium">
                     {name}
@@ -22,9 +23,10 @@ export default function Restockinfo({status, name, code, stock}){
             </div>
 
             <div className="text-sm text-gray-500">
-                {code} - {stock}
+                {code} | {stock}
             </div>
         </div>
+
 
     );
 }
