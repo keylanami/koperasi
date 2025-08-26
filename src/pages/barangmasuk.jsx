@@ -1,6 +1,6 @@
 import Sidebar from "@/components/layout/Sidebar";
 import Header from "@/components/layout/Header";
-import Table from "@/components/dashboard/Table";
+import TableMasuk from "@/components/dashboard/TableMasuk";
 
 export default function barangmasuk() {
     return (
@@ -9,7 +9,7 @@ export default function barangmasuk() {
         
                     <div className="flex-1 flex flex-col">
                         <Header/>
-                        <Table/>
+                        <TableMasuk/>
                     </div>
         </div>
     );

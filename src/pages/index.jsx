@@ -5,7 +5,7 @@ import Restocktable from "@/components/dashboard/Restocktable";
 
 export default function Home(){
     return (
-        <div className="flex bg-gray-50">
+        <div className="flex bg-gray-50 text-gray-600 select-none">
             <Sidebar/>
 
             <div className="flex-1 flex flex-col">

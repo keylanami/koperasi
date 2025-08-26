@@ -9,9 +9,9 @@ export default function Incomecard({title, amount, percentage, change, type}) {
         : "texxt-gray-500 bg-gray-100";
 
     return (
-        <Card className={`font-sans`}>
+        <Card className={`font-sans overflow-x-auto`}>
             <CardHeader>
-                <CardTitle className="text-l underline text-gray-900 font-extralight pb-5"> <span>Pendapatan </span>
+                <CardTitle className="text-xl text-gray-900 font-bold pb-5"> <span>Pendapatan </span>
                 {title}
                 </CardTitle>
 
